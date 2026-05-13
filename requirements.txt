@@ -1,0 +1,12 @@
+# A2 – Scribbling Agent | Requirements
+# Install: pip install -r requirements.txt
+ 
+# LangGraph + LangChain core
+langgraph>=1.2.0
+langchain-core>=1.4.0
+ 
+# Ollama LLM integration (ChatOllama)
+langchain-ollama>=1.1.0
+ 
+# Environment variable support (.env file)
+python-dotenv>=1.0.0
